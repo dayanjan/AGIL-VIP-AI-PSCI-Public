@@ -1,8 +1,8 @@
 # AGIL: Core Principles
 
-> **Purpose**: The foundational legitimacy document for AGIL. Can be posted publicly, included in syllabi, referenced in trademark discussions, and shared with curriculum committees.
+> **Purpose**: The foundational legitimacy document for AGIL. Can be posted publicly, included in syllabi, and shared with curriculum committees.
 >
-> **Use For**: Papers, websites, grant proposals, faculty governance review, trademark filings.
+> **Use For**: Papers, websites, grant proposals, faculty governance review.
 >
 > **Last Updated**: 2025-12-30
 
@@ -50,12 +50,6 @@ AGIL defines a learning **architecture**, not content. Instructors retain full a
 ### 7. Academic Integrity and Openness
 
 AGIL aligns with established principles of academic integrity and supports open critique, adaptation, and scholarly discussion of its methods.
-
----
-
-## Trademark Statement
-
-The AGIL trademark protects the name associated with this framework to ensure clarity and consistency, not to restrict pedagogical innovation or academic freedom.
 
 ---
 
