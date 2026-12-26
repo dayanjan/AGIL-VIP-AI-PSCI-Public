@@ -6,7 +6,7 @@ Thank you for your interest in AGIL. If you're considering using these materials
 
 ## What's in This Repository
 
-Everything here is freely available under CC BY-NC 4.0:
+Everything here is freely available under CC BY 4.0 (content) and MIT (code):
 
 - **20 empty talktorials** - Guided inquiry notebooks where students write code with AI assistance
 - **AGIL framework documentation** - The theoretical foundations and principles

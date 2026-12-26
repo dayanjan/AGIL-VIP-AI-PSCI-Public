@@ -691,7 +691,7 @@ Not applicable.
 
 ### Availability of data and materials
 
-The AGIL framework documentation, empty talktorial notebooks, and curriculum overview are openly available at: https://github.com/dayanjan/AGIL-VIP-AI-PSCI-Public. Solution notebooks and detailed instructor materials are available to verified educators under institutional license (see repository for details).
+The AGIL framework documentation, empty talktorial notebooks, and curriculum overview are openly available at: https://github.com/dayanjan/AGIL-VIP-AI-PSCI-Public. Solution notebooks and detailed instructor materials are free to verified educators on request (see repository for details).
 
 ### Competing interests
 

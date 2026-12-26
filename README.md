@@ -1,6 +1,6 @@
 # AGIL: AI-Guided Inquiry Learning for Computational Drug Discovery
 
-[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE-CODE)
 [![EdArXiv Preprint](https://img.shields.io/badge/EdArXiv-Preprint-blue.svg)](https://doi.org/10.35542/osf.io/k45fs_v1)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18152188.svg)](https://doi.org/10.5281/zenodo.18152188)
 
@@ -55,7 +55,7 @@ Passive observation     →     Active construction
 
 ### What Instructors Get
 
-Solution notebooks with complete working code are available under institutional license. See [FOR_EDUCATORS.md](FOR_EDUCATORS.md).
+Solution notebooks with complete working code are free to instructors on request. See [FOR_EDUCATORS.md](FOR_EDUCATORS.md).
 
 ### See It In Action
 
@@ -187,15 +187,14 @@ AGIL builds upon the excellent work of:
 
 ## License
 
-This work is licensed under a [Creative Commons Attribution-NonCommercial 4.0 International License](http://creativecommons.org/licenses/by-nc/4.0/).
+The educational content is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) ([LICENSE](LICENSE)). Source code (notebook code cells and the scripts in `automation/`) is licensed under the [MIT License](LICENSE-CODE).
 
 You are free to:
-- **Share** - copy and redistribute the material in any medium or format
-- **Adapt** - remix, transform, and build upon the material
+- **Share** - copy and redistribute the material in any medium or format, for any purpose
+- **Adapt** - remix, transform, and build upon the material for any purpose, including commercially
 
-Under the following terms:
-- **Attribution** - You must give appropriate credit
-- **NonCommercial** - You may not use the material for commercial purposes
+Under the following term:
+- **Attribution** - You must give appropriate credit, link to the license and indicate if changes were made
 
 ## Contact
 
