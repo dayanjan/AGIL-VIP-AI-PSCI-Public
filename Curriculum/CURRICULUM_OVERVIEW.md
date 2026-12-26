@@ -81,7 +81,7 @@ Students work with one of six therapeutically diverse drug targets:
 
 ## For Educators
 
-Detailed learning objectives, instructor notes, solution notebooks, and assessment materials are available to verified educators under institutional license.
+Detailed learning objectives, instructor notes, solution notebooks, and assessment materials are free to verified educators on request.
 
 See [FOR_EDUCATORS.md](../FOR_EDUCATORS.md) for access information.
 
@@ -89,4 +89,4 @@ See [FOR_EDUCATORS.md](../FOR_EDUCATORS.md) for access information.
 
 ## License
 
-This work is licensed under CC BY-NC 4.0.
+The content is licensed under CC BY 4.0; code is licensed under MIT.
